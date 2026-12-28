@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文论文去 AI 味"
+  short_description: "按本人样稿精简论文与实验报告，核对数据、引用和推断范围"
+  default_prompt: "用 $paper-voice-zh 对照我的样稿，只改结果分析，保留数据和引用，把需要核实的内容单列。"
